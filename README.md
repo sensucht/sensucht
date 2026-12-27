@@ -13,7 +13,7 @@ My current interests are:
   <img height=200 align="center" src="https://github-readme-stats-fast.vercel.app/api?username=sensucht&theme=tokyonight" />
 </a>
 <a href="https://github.com/Pranesh-2005/convoychat">
-  <img height=200 align="center" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=sensucht&card_width=460&theme=tokyonight&v=2" />
+  <img height=200 align="center" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=sensucht&card_width=460&theme=tokyonight" />
 </a>
 
 <!--
